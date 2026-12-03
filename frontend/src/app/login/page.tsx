@@ -378,11 +378,13 @@ export default function LoginPage() {
                 </div>
 
                 {/* RIGHT PANEL (White) */}
-                <div className="flex-1 bg-white flex flex-col p-20 relative z-20 h-full overflow-y-auto no-scrollbar justify-center">
-                    <div className="max-w-[400px] w-full mx-auto">
-                        {renderForm(true)}
+                <div className="flex-1 bg-white flex flex-col px-12 lg:px-20 py-8 relative z-20 h-full overflow-y-auto no-scrollbar">
+                    <div className="flex-1 flex items-center justify-center py-8">
+                        <div className="max-w-[400px] w-full">
+                            {renderForm(true)}
+                        </div>
                     </div>
-                    <footer className="absolute bottom-8 left-8 right-8 text-center pt-8 border-t border-neutral-100">
+                    <footer className="w-full text-center pt-6 border-t border-neutral-100 shrink-0">
                         <p className="text-[9px] text-black/20 font-bold uppercase tracking-[0.4em]">Tectra Technologies &copy; 2026</p>
                     </footer>
                 </div>
