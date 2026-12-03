@@ -26,7 +26,7 @@
     "bridge:logs": "pm2 logs biometric-bridge || npx pm2 logs biometric-bridge",
     "db:migrate-vps": "prisma db push --accept-data-loss && npm run seed",
     "lint": "eslint .",
-    "vercel-build": "prisma generate && prisma db push --skip-generate",
+    "vercel-build": "prisma generate && ([ -z \"$DATABASE_URL\" ] || prisma db push --skip-generate)",
     "test": "node --test \"test/*.test.js\""
   },
   "prisma": {
